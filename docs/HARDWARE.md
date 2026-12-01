@@ -136,4 +136,4 @@ The lengths and limits only exist in the simulation (they drive Dijkstra and veh
 
 **6. Running with the dashboard.**
 
-<img src="images/hero.jpg" alt="The diorama running next to the terminal dashboard" width="380">
+<img src="images/hero.jpg" alt="The diorama running next to the terminal dashboard" width="560">

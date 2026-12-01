@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.jpg" alt="The finished diorama with the live terminal dashboard" width="520">
+  <img src="docs/images/hero.jpg" alt="The finished diorama with the live terminal dashboard" width="720">
 </p>
 
 Vehicles are simulated in software and shown on the diorama as moving lights: a motorcycle is 1 LED, a car 2, a truck 3. The PC decides everything (routes, traffic lights, barriers); the Arduino only displays it. A live terminal dashboard mirrors the physical model, and you can close roads from the keyboard and watch vehicles find another way around.
