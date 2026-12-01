@@ -130,11 +130,11 @@ traffic-digital-twin/
 
 ## From breadboard to city
 
-| First working model | Finished |
-|---|---|
-| <img src="docs/images/build-3-first-working-model.jpg" width="400"> | <img src="docs/images/finished-top.jpg" width="300"> |
+| One street | First working model | Finished |
+|---|---|---|
+| <img src="docs/images/build-1-one-segment.jpg" width="220"> | <img src="docs/images/build-3-first-working-model.jpg" width="360"> | <img src="docs/images/finished-top.jpg" width="220"> |
 
-The buildings, park and parking lot are printed paper models. The full story, from a single LED strip to the finished city, is in the **[build log](docs/HARDWARE.md#build-log)**.
+Each street is one breadboard: a 74HC595 shift register driving 8 LEDs, wired with cut-to-length jumpers laid flat, then repeated six times to build the city. The buildings, park and parking lot are printed paper models. The full story, from a single LED strip to the finished city, is in the **[build log](docs/HARDWARE.md#build-log)**.
 
 ---
 
